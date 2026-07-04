@@ -1,0 +1,8 @@
+2026-07-04 00:20:41.249725 | User_id: 1 | Action: User registered
+2026-07-04 00:20:53.475420 | User_id: 1 | Action: User logged in
+2026-07-04 00:21:27.646747 | User_id: 1 | Action: Student added
+2026-07-04 00:22:12.393967 | User_id: 1 | Action: Student fully updated
+2026-07-04 00:22:29.212978 | User_id: 1 | Action: Student partially updated
+2026-07-04 00:22:43.380681 | User_id: 1 | Action: Student partially updated
+2026-07-04 00:22:54.973147 | User_id: 1 | Action: Student partially updated
+2026-07-04 00:23:07.433852 | User_id: 1 | Action: Student deleted
